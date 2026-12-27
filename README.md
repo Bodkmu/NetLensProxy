@@ -66,6 +66,8 @@ The debug build is published on the [Releases](../../releases) page as `NetLensP
 3. Open NetLensProxy, start the proxy, and install the generated CA certificate when prompted.
 4. Point the device (or a single app) at the proxy, and traffic starts appearing in the list.
 
+**Walkthrough video (2 min):** [NetLensProxy walkthrough](https://github.com/Bodkmu/NetLensProxy/releases/download/v1.0.0/NetLensProxy-walkthrough-v1.0.0.mp4) covers the same steps: install the APK, install the CA certificate, start the proxy, point the device at it, intercept and edit a request, and read the traffic list. It is a narrated walkthrough, and the frames are illustrations of each step rather than a screen recording of the app running.
+
 HTTPS interception needs the CA trusted on the device. On Android 7 and later, apps only trust user certificates if their network security config allows it, so apps that pin certificates or ship a strict config will not be decryptable. That is a platform rule, not a proxy bug.
 
 > Use NetLensProxy only on devices and apps you own or have written permission to test.
