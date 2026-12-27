@@ -59,7 +59,7 @@ A fuller walkthrough, including the extension lifecycle and the capability model
 
 ## Install
 
-The signed build is published on the [Releases](../../releases) page as `NetLensProxy-v1.0.0.apk`.
+The debug build is published on the [Releases](../../releases) page as `NetLensProxy-v1.0.0-debug.apk`.
 
 1. Download the APK to the device.
 2. Allow installs from your file manager when Android asks.
